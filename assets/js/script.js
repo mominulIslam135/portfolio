@@ -79,6 +79,7 @@
     "AMI · HES · Oracle MDM Specialist",
     "Full-Stack Web Developer",
     "Cross-Platform Mobile Engineer",
+    "LLM & AI Agent Developer",
   ];
   let roleIndex = 0, charIndex = 0, deleting = false;
 
