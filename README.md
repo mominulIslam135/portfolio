@@ -2,7 +2,7 @@
 
 Personal portfolio & CV site — Senior Application Engineer (AMI · HES · MDM · Full-Stack).
 
-Live at: https://mominulislam135.github.io/mis-cv/
+Live at: https://mominulislam135.github.io/portfolio/
 
 Built with plain HTML, CSS and vanilla JavaScript (no build step) — dark/light theme toggle,
 scroll-reveal animations, animated stats, and a downloadable PDF résumé.
